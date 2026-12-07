@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +11,7 @@ body {
     color: #222;
 }
 
+/* CABEÇALHO */
 .cabecalho {
     background-color: #111827;
     display: flex;
@@ -23,6 +25,7 @@ body {
     font-size: 28px;
     font-weight: bold;
 }
+
 .logo span {
     color: #ef4444;
 }
@@ -31,14 +34,19 @@ body {
     display: flex;
     gap: 25px;
 }
+
 .menu a {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.3s;
 }
+
 .menu a:hover {
     color: #ef4444;
 }
+
+/* BANNER */
 .banner {
     min-height: 350px;
     background: linear-gradient(135deg, #111827, #374151);
@@ -47,18 +55,19 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 40px;
+    padding: 40px 20px;
 }
+
 .banner-texto {
     max-width: 700px;
 }
 
-.banner h1{
+.banner h1 {
     font-size: 42px;
     margin-bottom: 20px;
 }
 
-.banner p{
+.banner p {
     font-size: 20px;
     margin-bottom: 30px;
 }
@@ -71,12 +80,14 @@ body {
     padding: 14px 25px;
     border-radius: 8px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .botao:hover {
     background-color: #dc2626;
 }
 
+/* PRODUTOS */
 main {
     padding: 60px 8%;
 }
@@ -100,14 +111,14 @@ main h2 {
     border-radius: 12px;
     width: 260px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     flex: 1 1 260px;
     max-width: 300px;
+    transition: transform 0.3s;
 }
 
-.produto:hover{
+.produto:hover {
     transform: translateY(-5px);
-    transition: 0.3s;
 }
 
 .icone {
@@ -115,12 +126,12 @@ main h2 {
     margin-bottom: 15px;
 }
 
-.produto h3{
+.produto h3 {
     font-size: 22px;
     margin-bottom: 12px;
 }
 
-.produto p{
+.produto p {
     color: #666;
     line-height: 1.5;
     margin-bottom: 20px;
@@ -141,17 +152,24 @@ main h2 {
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .produto button:hover {
     background-color: #ef4444;
 }
 
+/* SOBRE */
 .sobre {
     background-color: white;
     padding: 60px 8%;
     display: flex;
     align-items: center;
+    gap: 30px;
+}
+
+.sobre-texto {
+    flex: 1;
 }
 
 .sobre-texto h2 {
@@ -166,59 +184,88 @@ main h2 {
 
 .beneficios {
     flex: 1;
+    padding: 20px;
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
-.beneficios div{
+
+.beneficios div {
     flex: 1 1 150px;
     padding: 20px;
     background-color: #f3f4f6;
     border-radius: 10px;
     text-align: center;
 }
+
 .beneficios span {
     font-size: 35px;
 }
+
 .beneficios h3 {
     margin: 10px 0;
 }
+
 .beneficios p {
     color: #666;
 }
 
+/* CONTATO */
 .contato {
     padding: 60px 20px;
     text-align: center;
     background-color: #e5e7eb;
 }
+
 .contato h2 {
     margin-bottom: 15px;
 }
+
+/* RODAPÉ */
 footer {
     background-color: #111827;
     color: white;
     text-align: center;
     padding: 25px;
 }
+
+/* RESPONSIVIDADE */
 @media (max-width: 700px) {
+
     .cabecalho {
         flex-direction: column;
         gap: 20px;
     }
+
     .menu {
         flex-direction: column;
         text-align: center;
         gap: 12px;
     }
+
     .banner h1 {
         font-size: 32px;
     }
+
+    .banner p {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 40px 5%;
+    }
+
     .sobre {
         flex-direction: column;
         text-align: center;
+        padding: 40px 5%;
     }
+
     .beneficios {
         width: 100%;
+    }
+
+    .produto {
+        max-width: 100%;
     }
 }
